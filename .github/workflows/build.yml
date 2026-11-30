@@ -123,7 +123,7 @@ jobs:
       
           # Tag Image
           for tag in "${ALIAS_TAGS}"; do
-              podman tag $IMAGE "${IMAGE_NAME}:${IMAGE_TAG}"
+              podman tag $IMAGE "${IMAGE_NAME}:${tag}"
           done
       
           # Show Images
