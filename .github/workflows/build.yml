@@ -101,7 +101,7 @@ jobs:
           GIT_SHA=$(git rev-parse --short HEAD)
           alias_tags+=("${DATE}-${GIT_SHA}")
 
-          if [[ ! -v "${IMAGE_TAG}" ]]; then
+          if [[ ! -z "${IMAGE_TAG}" ]]; then
             alias_tags+=("${IMAGE_TAG}-${DATE}-${GIT_SHA}")
             alias_tags+=("${IMAGE_TAG}")
           fi
